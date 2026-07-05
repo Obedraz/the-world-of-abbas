@@ -1,0 +1,86 @@
+.primary-button{
+    position:relative;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:18px 42px;
+
+    background:#C6A15B;
+    color:#111;
+
+    border:1px solid #C6A15B;
+    border-radius:50px;
+
+    font-family:"Inter",sans-serif;
+    font-size:1rem;
+    font-weight:600;
+    letter-spacing:.5px;
+
+    cursor:pointer;
+    overflow:hidden;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        background .35s ease,
+        color .35s ease;
+}
+
+.primary-button span{
+    position:relative;
+    z-index:2;
+}
+
+.primary-button::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+    );
+
+    transform:translateX(-120%);
+    transition:transform .6s ease;
+
+}
+
+.primary-button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 15px 35px rgba(198,161,91,.30);
+
+}
+
+.primary-button:hover::before{
+
+    transform:translateX(120%);
+
+}
+
+.primary-button:active{
+
+    transform:translateY(-1px);
+
+}
+
+@media(max-width:768px){
+
+    .primary-button{
+
+        padding:16px 32px;
+
+        font-size:.95rem;
+
+    }
+
+}
