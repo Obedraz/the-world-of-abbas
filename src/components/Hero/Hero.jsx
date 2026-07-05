@@ -7,6 +7,7 @@ function Hero() {
   return (
     <section className="hero">
 
+      {/* Background Video */}
       <video
         className="hero-video"
         autoPlay
@@ -21,7 +22,6 @@ function Hero() {
       </video>
 
       <div className="hero-overlay"></div>
-
       <div className="hero-particles"></div>
 
       <Container>
@@ -37,7 +37,7 @@ function Hero() {
             className="hero-subtitle"
             initial={{ y: 30, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: .2 }}
+            transition={{ delay: 0.2 }}
           >
             STORIES THAT STAY WITH YOU
           </motion.p>
@@ -46,7 +46,7 @@ function Hero() {
             className="hero-title"
             initial={{ y: 50, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: .4 }}
+            transition={{ delay: 0.4 }}
           >
             THE WORLD
           </motion.h1>
@@ -55,7 +55,7 @@ function Hero() {
             className="hero-divider"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: .7 }}
+            transition={{ delay: 0.6 }}
           >
             <span></span>
             <p>OF</p>
@@ -66,7 +66,7 @@ function Hero() {
             className="hero-name"
             initial={{ y: 50, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: .9 }}
+            transition={{ delay: 0.8 }}
           >
             ABBAS
           </motion.h1>
@@ -75,11 +75,11 @@ function Hero() {
             className="hero-description"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 1.2 }}
+            transition={{ delay: 1 }}
           >
             Every story is a doorway into another world.
-            Discover psychological mysteries, emotional journeys
-            and unforgettable characters that remain with you
+            Discover psychological mysteries, emotional journeys,
+            unforgettable characters, and stories that stay with you
             long after the final page.
           </motion.p>
 
@@ -87,21 +87,26 @@ function Hero() {
             className="hero-quote"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 1.4 }}
+            transition={{ delay: 1.2 }}
           >
-            “Stories are not written.
-            They are discovered.”
+            “Stories are not written. They are discovered.”
           </motion.blockquote>
 
           <motion.div
             className="hero-actions"
-            initial={{ y: 25, opacity: 0 }}
+            initial={{ y: 30, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: 1.6 }}
+            transition={{ delay: 1.4 }}
           >
-            <Button>
+
+            <Button to="/stories">
               Explore Stories
             </Button>
+
+            <Button to="/about">
+              Meet Abbas
+            </Button>
+
           </motion.div>
 
           <motion.div

@@ -67,9 +67,9 @@ function GhostwritingSection() {
 
         </div>
 
-        <Button>
-          Write your Stories with ME!
-        </Button>
+       <Button to="/ghostwriting">
+    Write With Me
+</Button>
 
       </Container>
 

@@ -16,39 +16,47 @@ const stories = [
     year: "2026",
 
     readTime: "2.5 Hrs",
+
     words: 2450,
+
     chapters: 8,
 
     status: "Coming Soon",
 
     content: `
-CHAPTER ONE
+✦ STORY SYNOPSIS ✦
 
-The rain had already erased the footprints before anyone noticed they were there.
+Some people enter our lives by accident.
+Some become memories.
+A rare few become a part of who we are.
 
-He stood at the edge of the empty street, staring at a man he had never met.
+What begins as an ordinary school friendship slowly grows into an unbreakable bond—built through shared laughter, silent promises, misunderstandings, years of separation, and unexpected reunions. As time moves forward, life pulls them onto different paths, changing everything except the memories they left in each other.
 
-Yet something inside him whispered a terrifying truth.
+Yet one question refuses to fade.
 
-"You already know him."
+Can two people who once meant everything to each other ever truly become strangers?
 
-His face was unfamiliar.
+The Stranger I Know is an emotional coming-of-age novel about friendship, love that was never spoken aloud, the weight of memories, and the quiet pain of watching someone who once felt like home slowly become a stranger.
 
-His voice was unfamiliar.
+It is a story about growing up, letting go, and discovering that the deepest relationships are not always the ones we fight to keep—but the ones that continue to live within us, long after life has taken us apart.
 
-Everything about him was unfamiliar.
+Because not every goodbye is spoken.
 
-Except the feeling.
+Sometimes...
 
-The stranger smiled.
+it takes years.
 
-That smile felt like a forgotten memory.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-And from that moment...
+This is an exclusive preview from the upcoming novel.
 
-Nothing in his life remained the same.
+If these words stayed with you, imagine what the complete journey holds.
 
-(To be continued...)
+The full novel is currently in development.
+
+Thank you for reading.
+
+— Abbas
 `
   },
 
@@ -70,24 +78,42 @@ Nothing in his life remained the same.
 
     readTime: "3 Hrs",
 
+    words: 3100,
+
+    chapters: 10,
+
     status: "Coming Soon",
 
     content: `
-CHAPTER ONE
+✦ STORY SYNOPSIS ✦
 
-Sometimes love is not about staying.
+Some promises are made with words.
 
-Sometimes it is about leaving.
+The unforgettable ones are made with silence.
 
-Every goodbye carries a promise.
+Abbas is a young volleyball captain whose only dream is to lead his team to victory. During an inter-school tournament, he notices a girl in the crowd. They don't know each other's names. They don't exchange introductions. Yet, a single glance changes everything.
 
-Every promise carries a wound.
+A missed meeting...
 
-And every wound becomes a story.
+A mysterious phone call...
 
-This is the beginning of Wafaa.
+A tournament where every victory brings them closer, while fate keeps pulling them apart.
 
-(To be continued...)
+Years later, standing alone on a rain-soaked balcony in Goa with a cigarette in his hand, Abbas realizes that some stories never truly end. They simply wait... buried beneath memories, regrets, and unanswered questions.
+
+But one question still refuses to leave him:
+
+What if he had made just one different choice?
+
+WAFAA is a cinematic tale of first love, destiny, sacrifice, family, and the painful distance between what the heart wants and what life allows. It's a story where every coincidence feels like fate, every silence hides a confession, and every goodbye leaves behind another unanswered question.
+
+Because sometimes the greatest love story isn't about two people who found each other...
+
+It's about two people who never stopped looking.
+
+Before they knew each other's names... they had already changed each other's lives.
+
+— Abbas
 `
   },
 
@@ -101,36 +127,51 @@ This is the beginning of Wafaa.
     genre: "Psychological Fiction",
 
     description:
-      "Some addictions are not substances. They become people, memories and obsessions.",
+      "Maybe this wasn't just his story. Maybe, somewhere, it was yours too.",
 
     image: "/covers/addiction.jpg",
 
     year: "2026",
 
-    readTime: "1 Hrs",
+    readTime: "1 Hr",
+
+    words: 1900,
+
+    chapters: 6,
 
     status: "Coming Soon",
 
     content: `
-CHAPTER ONE
+✦ STORY SYNOPSIS ✦
 
-Everyone believes addiction begins with a choice.
+Addiction doesn't always arrive like a storm.
 
-They're wrong.
+Sometimes it enters with a single search...
+a harmless joke...
+or a moment of curiosity.
 
-Sometimes it begins with a single conversation.
+Years later, all that's left is guilt, broken trust, and a stranger staring back from the mirror.
 
-Sometimes it begins with loneliness.
+When a quiet hostel conversation takes an unexpected turn, one boy finally reveals the secret he has buried for years—a secret that began in childhood and slowly consumed everything he thought he controlled.
 
-Sometimes...
+This is not just a story about pornography.
 
-It begins with one person.
+It's about loneliness.
+Curiosity.
+Shame.
+Silence.
 
-And before you realize it—
+And the battle to become yourself again before it's too late.
 
-they become impossible to forget.
+Because the most dangerous addictions aren't the ones everyone can see...
 
-(To be continued...)
+They're the ones you hide behind a locked screen.
+
+"Some stories are meant to entertain. This one is meant to save someone."
+
+Thank you for reading.
+
+— Abbas
 `
   }
 

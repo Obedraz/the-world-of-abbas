@@ -84,3 +84,31 @@
     }
 
 }
+.button-link{
+    text-decoration:none;
+}
+.primary-button-link{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+
+    background:#C6A15B;
+    color:#111;
+
+    padding:16px 38px;
+
+    border-radius:8px;
+
+    transition:.35s;
+
+    font-weight:600;
+}
+
+.primary-button-link:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 35px rgba(198,161,91,.25);
+
+}

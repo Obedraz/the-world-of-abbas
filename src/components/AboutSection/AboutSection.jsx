@@ -30,9 +30,9 @@ function AboutSection() {
 
           <div className="about-action">
 
-            <Button>
-              Meet Abbas
-            </Button>
+            <Button to="/about">
+    Meet Abbas
+</Button>
 
           </div>
 

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import Container from "../ui/Container";
 import "./Navbar.css";
+import logo from "../../assets/images/logo.png";
 
 function Navbar() {
 
@@ -29,11 +30,17 @@ function Navbar() {
 
           <div className="navbar-brand">
 
-            <span className="brand-small">
-              {scrolled ? "THE WORLD OF ABBAS" : "ABBAS WRITES PRESENTS"}
-            </span>
+  <img
+    src={logo}
+    alt="Abbas Logo"
+    className="navbar-logo"
+  />
 
-          </div>
+  <span>
+    ABBAS WRITES PRESENTS
+  </span>
+
+</div>
 
           <nav className="navbar-links">
 

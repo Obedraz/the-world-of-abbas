@@ -125,3 +125,34 @@
     }
 
 }
+.navbar-brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+    color:#f6f4f1;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    font-size:.9rem;
+
+    font-weight:600;
+}
+
+.navbar-logo{
+    width:64px;
+    height:64px;
+    object-fit:contain;
+    transition:all .35s ease;
+    flex-shrink:0;
+}
+
+.navbar-brand:hover .navbar-logo{
+
+    transform:rotate(-4deg) scale(1.08);
+
+    filter:drop-shadow(0 0 12px rgba(198,161,91,.45));
+
+}

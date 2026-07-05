@@ -6,6 +6,7 @@ import Container from "../components/ui/Container";
 import Button from "../components/ui/Button";
 import AboutJourney from "../components/AboutJourney/AboutJourney";
 
+
 function About() {
 
   const journeyRef = useRef(null);
@@ -19,6 +20,7 @@ function About() {
   return (
 
     <section className="page">
+      
 
       <Container>
 
