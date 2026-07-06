@@ -195,11 +195,11 @@ function Contact() {
 
           />
 
-          <Button>
+        <Button type="submit">
 
-            {loading ? "Sending..." : "Send Inquiry"}
+  {loading ? "Sending..." : "Send Inquiry"}
 
-          </Button>
+</Button>
 
           {submitted && (
 

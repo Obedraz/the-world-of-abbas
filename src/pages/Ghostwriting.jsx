@@ -3,7 +3,7 @@ import "./Ghostwriting.css";
 
 import Container from "../components/ui/Container";
 import Button from "../components/ui/Button";
-import { Link } from "react-router-dom";
+
 import { useRef } from "react";
 
 function Ghostwriting() {
@@ -188,11 +188,9 @@ return (
             Let's transform your ideas into something unforgettable.
           </p>
 
-          <Link to="/contact">
-  <Button>
-    Start Your Project
-  </Button>
-</Link>
+          <Button to="/contact">
+  Start Your Project
+</Button>
 
         </section>
 
